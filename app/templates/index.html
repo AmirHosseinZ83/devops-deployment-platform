@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ app_name }}</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 850px;
+            padding: 45px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .status {
+            display: inline-block;
+            margin: 20px 0;
+            padding: 10px 18px;
+            border-radius: 30px;
+            background: #14532d;
+            color: #86efac;
+        }
+
+        .technologies {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .tech {
+            padding: 12px 18px;
+            background: #334155;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        footer {
+            margin-top: 35px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+
+        <h1>{{ app_name }}</h1>
+
+        <p>
+            An automated platform for deploying and managing
+            web applications using open-source DevOps tools.
+        </p>
+
+        <div class="status">
+            Application is running
+        </div>
+
+        <h3>Technology Stack</h3>
+
+        <div class="technologies">
+            <div class="tech">Linux</div>
+            <div class="tech">Ansible</div>
+            <div class="tech">Docker</div>
+            <div class="tech">Docker Compose</div>
+            <div class="tech">Python Flask</div>
+            <div class="tech">PostgreSQL</div>
+            <div class="tech">Nginx</div>
+            <div class="tech">GitHub Actions</div>
+        </div>
+
+        <footer>
+            DevOps University Project | Version 1.0.0
+        </footer>
+
+    </main>
+</body>
+</html>
